@@ -1,18 +1,16 @@
-# 18-DOF Hexapod
+# Omicron
 
-> Side project, still in progress. The robot and the servo board are other people's designs. I printed, assembled and wired them.
+> An 18-DOF hexapod. Side project, still in progress. The robot and the servo board are other people's designs. I printed, assembled and wired them.
 
 I like spiders, and I wanted to get a spider robot moving.
 
 ## Where it is now
 
 - Printed in PETG and assembled, with all 18 servos mounted and wired.
-- So far I have controlled the waist and shoulder joints:
-  - the waist joints moving on their own
-  - the waist and shoulder joints moving together, in a pattern that looks like a tripod gait
+- So far I am moving servos: the waist servos on their own, and the waist and shoulder servos together.
 - It does not walk yet.
 
-The test code is AI-generated.
+The test code in this repo moves only the waist and shoulder servos. It is AI-generated.
 
 ## Hardware
 
@@ -21,12 +19,12 @@ The test code is AI-generated.
 | Legs | 6, with 3 servos each |
 | Servos | 18 x MG996R |
 | Controller | Arduino Mega |
-| Servo board | HowToMechatronics design |
+| Servo board | HowToMechatronics design, mounted on top of the Mega |
 | Frame | 3D printed in PETG |
 
 ## Next
 
-- Control the knee joints and get it walking.
+- Move the knee servos and get it walking.
 
 ## Credits
 
